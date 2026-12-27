@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://rizkoimsar.my.id/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://rizkoimsar.my.id/img/rizko.webp</image:loc>
+      <image:title>Rizko Imsar — Frontend Developer &amp; Produser EDM</image:title>
+      <image:caption>Foto resmi Rizko Imsar, frontend developer, produser musik EDM, content creator, dan desainer asal Bukittinggi, Sumatera Barat.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://rizkoimsar.my.id/about.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://rizkoimsar.my.id/img/rizko.webp</image:loc>
+      <image:title>Profil Rizko Imsar</image:title>
+      <image:caption>Foto profil Rizko Imsar untuk halaman latar belakang dan perjalanan karier.</image:caption>
+    </image:image>
+  </url>
+</urlset>

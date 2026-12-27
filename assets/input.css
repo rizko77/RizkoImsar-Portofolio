@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-cream: #f4efe6;
+  --color-parchment: #faf7f2;
+  --color-ink: #1a2421;
+  --color-muted: #525d58;
+  --color-line: #d6ccbc;
+  --color-terracotta: #9e3b2e;
+  --color-brass: #9c7a3c;
+
+  --color-night: #111614;
+  --color-night-card: #18201d;
+  --color-night-line: #28332f;
+  --color-night-ink: #f0ebe1;
+  --color-night-muted: #a4ada9;
+  --color-night-brass: #c9a762;
+  --color-night-coral: #d47566;
+
+  --font-display: Arial, Helvetica, sans-serif;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    background-image: radial-gradient(rgba(26, 36, 33, 0.035) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  .dark body {
+    background-color: var(--color-night);
+    color: var(--color-night-ink);
+    background-image: radial-gradient(rgba(240, 235, 225, 0.035) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  ::selection {
+    background-color: var(--color-terracotta);
+    color: #faf7f2;
+  }
+
+  .dark ::selection {
+    background-color: var(--color-night-brass);
+    color: #111614;
+  }
+}
+
+/* Signature retro vinyl disc behind hero portrait */
+.vinyl-disc {
+  background:
+    radial-gradient(circle, var(--color-cream) 0 2.5%, var(--color-terracotta) 3% 15.5%, #1d1d1c 16% 16.8%, transparent 17%),
+    radial-gradient(circle, transparent 0 42%, rgba(255, 255, 255, 0.06) 43%, transparent 44%),
+    repeating-radial-gradient(circle, #141413 0 2.5px, #252523 3.5px 4.5px);
+  box-shadow: 0 20px 45px -15px rgba(17, 22, 20, 0.45);
+}
+
+.dark .vinyl-disc {
+  background:
+    radial-gradient(circle, var(--color-night) 0 2.5%, var(--color-night-brass) 3% 15.5%, #0f1211 16% 16.8%, transparent 17%),
+    radial-gradient(circle, transparent 0 42%, rgba(255, 255, 255, 0.07) 43%, transparent 44%),
+    repeating-radial-gradient(circle, #0e0e0e 0 2.5px, #1e1e1c 3.5px 4.5px);
+}
+
+.vinyl-label-ring {
+  border: 1px solid rgba(250, 247, 242, 0.35);
+}
+
+/* Subtle brass hairline ornament */
+.editorial-rule {
+  position: relative;
+}
+
+.editorial-rule::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  margin-top: 0.75rem;
+  background-color: var(--color-terracotta);
+}
+
+.dark .editorial-rule::after {
+  background-color: var(--color-night-brass);
+}
+
+/* Accordion animation & clean indicator */
+details summary {
+  list-style: none;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
+/* Subtle reveal animation with reduced-motion respect */
+@keyframes softSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.group:hover .vinyl-spin {
+  animation: softSpin 14s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .group:hover .vinyl-spin {
+    animation: none;
+  }
+}

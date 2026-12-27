@@ -1,0 +1,60 @@
+# Rizko Imsar
+
+> Portofolio resmi Rizko Imsar — Frontend Web Developer, Produser Musik EDM, Content Creator, Akademisi, IT Support, dan Desainer Grafis asal Bukittinggi, Sumatera Barat, Indonesia.
+
+## Halaman Utama
+- [Portofolio / Beranda](https://rizkoimsar.my.id/): Halaman utama berisi Home, About Me, Karya (My Portfolio), Layanan, Skills, Connect Me, dan Contact + FAQ.
+- [Profil Lengkap](https://rizkoimsar.my.id/about.html): Latar belakang, perjalanan karier sejak 2018, pendidikan, dan daftar kanal resmi.
+
+## Ringkasan Fakta
+- **Nama Lengkap:** Rizko Imsar
+- **Domisili:** Bukittinggi, Sumatera Barat, Indonesia
+- **Pendidikan:** Alumni UIN Sjech M. Djamil Djambek Bukittinggi
+- **Peran Saat Ini (2026):** IT Support & Desainer di Bukittinggi Printing Solutions (BPS)
+- **Pengalaman Utama:** Produksi Musik EDM (sejak 2018), Content Creator (sejak 2019), Web Development (sejak 2023), Riset Akademik Informatika (2024)
+
+## Layanan
+- **Pengembangan Web & Frontend:** Pembuatan landing page, portofolio, dan antarmuka web modern yang cepat, responsif, dan ramah SEO maupun pencarian AI.
+- **Desain Grafis & UI/UX:** Desain antarmuka digital, materi percetakan profesional, identitas visual, dan sampul album (cover artwork) musik.
+- **Produksi Musik & Audio EDM:** Pembuatan musik orisinal, remix, sound design, dan distribusi musik digital.
+- **IT Support & Solusi Digital:** Troubleshooting perangkat lunak, dukungan operasional IT, dan optimasi alur kerja berbasis AI.
+
+## Keahlian & Alat Kerja
+- **Teknologi:** AI Prompt Code & Workflow (84%), HTML/CSS/Tailwind CSS v4/JavaScript (80%), PHP/Laravel/MySQL (80%), Python (75%)
+- **Kompetensi:** Frontend Development, UI/UX Design, SEO & AI Search Optimization (GEO), EDM Music Production, Graphic Design, Content Creation, IT Support, Penulisan Akademik
+- **Alat Kerja:** Visual Studio Code, Google Antigravity, AI Agent (Claude, Copilot), Microsoft Office, Linux, Tailwind CSS v4 & Git
+
+## Karya Pilihan
+
+### Web & Coding
+- [Abonie SmartLink](https://abni.link/): Satu Link, Semua Musikmu, Jangkau Dunia
+- [Abonie Artwork](https://abonieartwork.com/): Create Your Album Cover
+- [KreasiPro Music](https://kreasipromusic.com/): Music Distribution & Publisher
+- [Game Denis Killer](https://denis-killer.netlify.app/): Game berbasis Web Penghindar Denis
+- [LittleOS Gajah PHP Runtime](https://github.com/rizko77/LittleOS-Gajah-PHP-Runtime): Lightweight, standalone OS built on a PHP runtime
+- [NekoShare File Transfer](https://github.com/rizko77/NekoShare-File-Transfer-Desktop): File transfer application for Desktop PC
+
+### Musik EDM & Remix
+- [Rizko Imsar - Mokondo (Official Audio)](https://www.youtube.com/watch?v=g6_6D2trKaA): Dj Terbaru Tiktok
+- [Rizko Imsar - Bulu Jembvut (Official Audio)](https://www.youtube.com/watch?v=Brs8AmOHVsE&pp=0gcJCSgLAYcqIYzv): Official Audio Track
+- [Rizko Imsar - DONTOL FUNK (Official Audio)](https://www.youtube.com/watch?v=ak_AqKgELe8): Phonk / Funk Music
+- [DJ CUPID FIFTY FIFTY X MELODY PHONK JEDAG JEDUG](https://www.youtube.com/watch?v=DksCOk_vdX4): Rizko Imsar Remix
+- [Squidward - Saat Aku Menangis Aku Butuh 4 Lembar Tisu](https://www.youtube.com/shorts/7AHeV_ZTbxg): Remix Story WA #shorts
+- [Onii Chan Ada Pesan Remix](https://www.youtube.com/shorts/l0UC0eM8sgk): (Rizko Edit) ft Mythia Batford
+- [Ih takutnya funk version](https://www.youtube.com/shorts/ty1UBriUucA): Meme Funk Phonk Music
+
+### Video & Konten
+- [Perbedaan Dokter Online Ketika Ngasih Edukasi](https://www.youtube.com/watch?v=zkt0sBLXovU): Dokter Brando vs Dokter Tirta
+- [Upin Ipin joget ajojing ala ala ajojing](https://www.youtube.com/shorts/e6B4MFB3n8s): #shorts #meme
+- [Kucing Bernyanyi, Tapi...](https://www.youtube.com/shorts/Q3l22T-xrFY): #shorts #meme
+
+## Akun Resmi
+- [GitHub](https://github.com/rizko77)
+- [LinkedIn](https://www.linkedin.com/in/rizkoimsar/)
+- [YouTube Main](https://www.youtube.com/@RizkoImsar)
+- [YouTube 2.0](https://www.youtube.com/@RizkoImsar2.0)
+- [Instagram](https://www.instagram.com/rizkoimsar_/)
+- [TikTok](https://www.tiktok.com/@rizkoimsar/)
+- [X (Twitter)](https://x.com/RizkoImsar)
+- [Facebook 1](https://www.facebook.com/rizko.imsar)
+- [Facebook 2](https://www.facebook.com/profile.php?id=61582198821165)
